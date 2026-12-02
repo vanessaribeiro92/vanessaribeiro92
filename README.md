@@ -12,7 +12,7 @@
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanessaribeiro92&layout=compact&langs_count=7&theme=radical&title_color=61dafb&text_color=FFFFFF&icon_color=61dafb&bg_color=20232a"/>
 </div>
   <br>
- <div style="display: inline_block><br>
+ <div style="display: inline_block"><br/>
   <img align="center" alt="Vanessa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img align="center" alt="Vanessa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="Vanessa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
