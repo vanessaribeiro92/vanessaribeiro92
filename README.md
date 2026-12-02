@@ -1,8 +1,9 @@
 
 ## Olá! Eu sou a Vanessa Ribeiro
 
-- 🔭 Hoje trabalho com front-end (React)
-- 🌱 Estudando Typescript
+- 🔭 Há 8 anos trabalhando com front-end 
+- Atualmente tenho conhecimentos sólidos em React.js, Typescript, Taillwind, NEXT.js, IA.
+
 
 <br>
 <div align="center">
