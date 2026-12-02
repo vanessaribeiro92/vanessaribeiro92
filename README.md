@@ -2,7 +2,7 @@
 ## Olá! Eu sou a Vanessa Ribeiro
 
 - 🔭 Há 8 anos trabalhando com front-end 
-- Atualmente tenho conhecimentos sólidos em React.js, Typescript, Taillwind, NEXT.js, IA.
+- Atualmente tenho conhecimentos sólidos em React.js, Typescript, Tailwind, NEXT.js, IA.
 
 
 <!-- <br> -->
